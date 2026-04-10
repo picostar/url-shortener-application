@@ -1,0 +1,9 @@
+service : {
+  getAllMappings: () -> (vec record {
+                               text;
+                               text;
+                               nat;
+                             }) query;
+  getOriginalUrl: (shortCode: text) -> (text);
+  shortenUrl: (longUrl: text) -> (text);
+}
